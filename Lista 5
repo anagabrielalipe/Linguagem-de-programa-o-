@@ -82,16 +82,19 @@ int main(int argc, char *argv[]) {
 	printf ("O numero %d em binario = %d%d%d%d%d%d%d", n, res%2, bit_2, bit_4, bit_8, bit_16, bit_32, bit_64);
 	
 	//exercicio 4//
-		int maior;
-	    int vetor[10];
-	    
-		int calcula_maior(int a, int b) {
-		   if (a > b) {
+#include<stdio.h>
+#include<stdlib.h>
+
+	int calcula_maior(int a, int b){
+		   if (a > b)
 		       return a;
-		   } else {
+		    else 
 		       return b;
-		    }
-		}
+		}	
+int main(){
+	    int maior;
+	    int vetor[10];
+	    int i;
 		
 		printf("\nDigite 10 numeros:\n");
 		
@@ -105,6 +108,8 @@ int main(int argc, char *argv[]) {
 		    }
 		
 		printf("\n%d e o maior\n", maior);
+		return 0;
+	}
 
         // exercício 5 //
 
